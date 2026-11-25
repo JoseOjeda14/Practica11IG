@@ -31,3 +31,5 @@ Este prototipo desarrolla una escena marítima en 3D protagonizada por un **Krak
 Para el desarrollo de este prototipo se ha utilizado asistencia de inteligencia artificial, **Gemini** para adaptar la geometría de la criatura articulada a la temática marina, configurar el oleaje de forma más optimizada y para entender el estructurado del encadenamiento de estados e interactividad con `tween.js`.
 
 ## Video de ejemplo:
+
+https://github.com/user-attachments/assets/980489e7-1bf1-4e92-acb3-0b340c4a032d
